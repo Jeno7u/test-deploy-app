@@ -1,0 +1,5 @@
+
+services:
+  platform-custom:
+    build: .
+    image: reg.hsd.tcinet.su/platform-custom:latest
